@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vibetime</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main>
+    <h1>Vibetime</h1>
+    <label class="toggle-row"><span><strong>Extension</strong><small id="enabled-label">On</small></span><input id="enabled" type="checkbox" checked aria-label="Turn Vibetime on or off"></label>
+    <h2>Display style</h2>
+    <select id="display-mode" aria-label="Display style">
+      <option value="original-local">Show both: original first — 13:00 UTC (16:00)</option>
+      <option value="converted-only">Converted time only — 16:00</option>
+      <option value="local-original">Show both: converted first — 16:00 (13:00 UTC)</option>
+    </select>
+    <h2>Converted time zone</h2>
+    <select id="time-zone" aria-label="Converted time zone">
+      <option value="system">System timezone</option>
+      <option value="UTC">UTC</option>
+      <option value="America/New_York">New York (Eastern)</option>
+      <option value="America/Los_Angeles">Los Angeles (Pacific)</option>
+      <option value="Europe/London">London (UK)</option>
+      <option value="Europe/Berlin">Berlin (Central European)</option>
+      <option value="Europe/Istanbul">Istanbul (GMT+3)</option>
+      <option value="Asia/Tokyo">Tokyo (Japan)</option>
+    </select>
+    <h2>Converted time format</h2>
+    <label class="choice format-choice">
+      <input type="radio" name="format" value="24">
+      <span><strong>24-hour</strong><small>16:00</small></span>
+    </label>
+    <label class="choice format-choice">
+      <input type="radio" name="format" value="12">
+      <span><strong>12-hour</strong><small>4:00 PM</small></span>
+    </label>
+    <h2>Appearance</h2>
+    <select id="theme" aria-label="Popup appearance">
+      <option value="system">Follow system</option>
+      <option value="light">Light</option>
+      <option value="dark">Dark</option>
+      <option value="vibetime">Vibetime (Mint &amp; Deep Teal)</option>
+    </select>
+  </main>
+  <script src="popup.js"></script>
+</body>
+</html>
+
+
+

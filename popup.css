@@ -1,0 +1,27 @@
+:root { color-scheme: light dark; font: 13px/1.45 system-ui, sans-serif; }
+:root[data-theme="light"] { color-scheme: light; }
+:root[data-theme="dark"] { color-scheme: dark; }
+:root[data-theme="vibetime"] { color-scheme: dark; --mint: #2cc2a4; --deep-teal: #1e465f; --warm-orange: #ff5b2e; }
+:root[data-theme="vibetime"] body { background: #20292c; color: #effff9; }
+:root[data-theme="vibetime"] h1 { color: var(--mint); }
+:root[data-theme="vibetime"] h2 { color: #8be2ce; }
+:root[data-theme="vibetime"] .toggle-row, :root[data-theme="vibetime"] .choice + .choice { border-color: #38545c; }
+:root[data-theme="vibetime"] input { accent-color: var(--mint); }
+:root[data-theme="vibetime"] select { background: var(--deep-teal); border-color: var(--mint); color: #fff; }
+:root[data-theme="vibetime"] select:focus-visible { outline: 2px solid var(--warm-orange); outline-offset: 2px; }
+body { width: 310px; margin: 0; background: Canvas; color: CanvasText; }
+main { padding: 16px; }
+h1 { margin: 0; font-size: 17px; }
+p { margin: 4px 0 12px; color: color-mix(in srgb, CanvasText 70%, transparent); }
+h2 { margin: 12px 0 0; font-size: 13px; }
+.toggle-row { display: flex; align-items: center; justify-content: space-between; padding: 10px 0; margin-bottom: 5px; border-bottom: 1px solid color-mix(in srgb, CanvasText 16%, transparent); }
+.toggle-row span { display: grid; gap: 2px; }
+.toggle-row small { color: color-mix(in srgb, CanvasText 70%, transparent); }
+.toggle-row input { width: 36px; height: 20px; accent-color: #4f75df; }
+.choice { display: flex; align-items: flex-start; gap: 10px; padding: 11px 4px; cursor: pointer; }
+.choice + .choice { border-top: 1px solid color-mix(in srgb, CanvasText 16%, transparent); }
+.choice input { margin: 3px 0 0; accent-color: #4f75df; }
+.choice span { display: grid; gap: 3px; }
+.choice small { color: color-mix(in srgb, CanvasText 70%, transparent); font-size: 12px; }
+.format-choice { padding-top: 8px; padding-bottom: 8px; }
+select { box-sizing: border-box; width: 100%; margin-top: 6px; padding: 8px; border: 1px solid color-mix(in srgb, CanvasText 24%, transparent); border-radius: 7px; background: Canvas; color: CanvasText; font: inherit; }

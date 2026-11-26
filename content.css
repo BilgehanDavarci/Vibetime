@@ -1,0 +1,40 @@
+.vibetime-converted {
+  position: relative !important;
+  display: inline-block !important;
+  padding: 0.08em 0.34em !important;
+  border: 1px solid #2cc2a4 !important;
+  border-radius: 0.42em !important;
+  background: #1e465f !important;
+  color: #9cf0dc !important;
+  font: inherit !important;
+  line-height: 1.45 !important;
+  white-space: nowrap !important;
+  cursor: help !important;
+  box-shadow: 0 1px 3px rgb(10 34 43 / 22%) !important;
+}
+.vibetime-converted:hover,
+.vibetime-converted:focus-visible {
+  background: #2cc2a4 !important;
+  color: #123440 !important;
+  outline: 2px solid #1e465f !important;
+  outline-offset: 1px !important;
+}
+.vibetime-hover-panel {
+  display: none !important;
+  position: absolute !important;
+  z-index: 2147483647 !important;
+  left: 0 !important;
+  top: calc(100% + 6px) !important;
+  width: 190px !important;
+  height: 90px !important;
+  box-sizing: border-box !important;
+  border: 1px solid #2cc2a4 !important;
+  border-radius: 10px !important;
+  background: #1e465f !important;
+  box-shadow: 0 8px 24px rgb(0 0 0 / 28%) !important;
+  pointer-events: none !important;
+}
+.vibetime-converted:hover .vibetime-hover-panel,
+.vibetime-converted:focus-visible .vibetime-hover-panel {
+  display: block !important;
+}
